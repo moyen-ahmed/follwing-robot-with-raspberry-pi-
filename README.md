@@ -137,3 +137,7 @@ The robot:
 This project successfully demonstrates how a **Raspberry Pi Pico H** can be used to develop a **reactive human-following robot** suitable for retail environments. While current limitations exist, its modular and extensible design makes it ideal for future upgrades involving AI, voice control, and autonomous navigation.
 
 ---
+
+## Contributors
+- Ishtiak Ahmed Moyen ([@moyen-ahmed](https://github.com/moyen-ahmed))
+- Md. Rakib Rayhan ([@mrakibrayhan](https://github.com/mrakibrayhan))
